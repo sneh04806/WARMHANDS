@@ -1,0 +1,403 @@
+.hero {
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  padding: 50px 8%;
+  background: linear-gradient(
+    120deg,
+    #fffaf2,
+    #f4e7d7
+  );
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.tagline {
+  color: #e87945;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: 64px;
+  color: #19324d;
+  line-height: 1.1;
+  margin: 20px 0;
+}
+
+.hero-description {
+  font-size: 18px;
+  color: #5e6874;
+  line-height: 1.7;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.hero-buttons button {
+  padding: 15px 25px;
+  border: none;
+  border-radius: 8px;
+  background: #e87945;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.hero-buttons .secondary-button {
+  background: transparent;
+  color: #19324d;
+  border: 1px solid #19324d;
+}
+.hero-image {
+    width: 400px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+.how-it-works {
+  padding: 75px 8%;
+  text-align: center;
+  background: #ffffff;
+}
+
+.how-it-works h2 {
+  color: #19324d;
+  font-size: 36px;
+}
+
+.section-description {
+  color: #687585;
+  margin-bottom: 40px;
+}
+
+.steps-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.step-card {
+  padding: 35px 25px;
+  background: #fffaf2;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+.step-icon {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.step-card h3 {
+  color: #19324d;
+}
+
+.step-card p {
+  color: #687585;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .steps-container {
+    grid-template-columns: 1fr;
+  }
+}
+.why-warmhands {
+  padding: 75px 8%;
+  text-align: center;
+  background: #fffaf2;
+}
+
+.why-warmhands h2 {
+  color: #19324d;
+  font-size: 36px;
+}
+
+.why-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.why-card {
+  background: white;
+  padding: 35px 25px;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+.why-card span {
+  font-size: 42px;
+}
+
+.why-card h3 {
+  color: #19324d;
+}
+
+.why-card p {
+  color: #687585;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .why-container {
+    grid-template-columns: 1fr;
+  }
+}
+/* Featured Donations */
+
+.featured-donations {
+  padding: 70px 8%;
+  text-align: center;
+  background: #f8f9fc;
+}
+
+.featured-donations h2 {
+  font-size: 36px;
+  color: #172554;
+  margin-bottom: 15px;
+}
+
+.section-description {
+  color: #64748b;
+  margin-bottom: 35px;
+  font-size: 17px;
+}
+
+.donation-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.donation-card {
+  background: white;
+  padding: 30px 22px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.donation-card:hover {
+  transform: translateY(-6px);
+}
+
+.donation-icon {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.donation-card h3 {
+  color: #172554;
+  margin-bottom: 12px;
+}
+
+.donation-card p {
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.donation-card button {
+  background: #b94b3c;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 8px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+/* Our Impact */
+
+.our-impact {
+  padding: 70px 8%;
+  text-align: center;
+  background: #fff4ed;
+}
+
+.our-impact h2 {
+  color: #172554;
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.our-impact > p {
+  color: #64748b;
+  margin-bottom: 35px;
+}
+
+.impact-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.impact-cards div {
+  background: white;
+  padding: 28px;
+  border-radius: 14px;
+}
+
+.impact-cards h3 {
+  color: #b94b3c;
+  font-size: 23px;
+}
+
+.impact-cards p {
+  color: #64748b;
+  line-height: 1.6;
+}
+/* Call to Action */
+
+.home-cta {
+  padding: 75px 8%;
+  text-align: center;
+  background: #172554;
+  color: white;
+}
+
+.home-cta h2 {
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.home-cta p {
+  color: #e2e8f0;
+  margin-bottom: 25px;
+}
+
+.cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.cta-buttons button {
+  padding: 13px 25px;
+  border: none;
+  border-radius: 8px;
+  background: #b94b3c;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+/* Footer */
+
+.home-footer {
+  background: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.home-footer h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin: 25px 0;
+}
+
+.footer-links a {
+  color: #e2e8f0;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #fca5a5;
+}
+
+.copyright {
+  color: #94a3b8;
+  font-size: 13px;
+}
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+  .donation-cards,
+  .impact-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .featured-donations h2,
+  .our-impact h2,
+  .home-cta h2 {
+    font-size: 27px;
+  }
+
+  .featured-donations,
+  .our-impact,
+  .home-cta {
+    padding: 45px 6%;
+  }
+
+  .footer-links {
+    gap: 15px;
+  }
+}
+/* Center the complete Hero Section */
+
+.hero {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 60px 20px;
+  box-sizing: border-box;
+}
+
+.hero-content {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-content h1 {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.tagline,
+.hero-description {
+  text-align: center;
+  width: 100%;
+}
+
+.hero-image {
+  display: block;
+  width: 100%;
+  max-width: 450px;
+  height: auto;
+  margin: 20px auto;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+  margin: 20px auto 0;
+  flex-wrap: wrap;
+}
